@@ -1,0 +1,9 @@
+package pato:pkg@0.1.0;
+
+interface iface {
+  init: func() -> string;
+}
+
+world main {
+  export iface;
+}
